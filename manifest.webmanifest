@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Zeno e Milo e la partita delle note",
+  "short_name": "Partita di note",
+  "description": "Impara a leggere le note in chiave di violino giocando a tennis, ping pong, calcio e hockey.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#283044",
+  "theme_color": "#283044",
+  "categories": ["education", "games", "music"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
