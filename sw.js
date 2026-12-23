@@ -1,7 +1,7 @@
 /* Rende il gioco installabile e giocabile senza connessione.
    Quando modifichi il gioco, aumenta il numero di VERSIONE. */
 const PREFISSO = 'partita-note-';
-const VERSIONE = PREFISSO + 'v1';
+const VERSIONE = PREFISSO + 'v4';
 const FILE = [
   './', './index.html', './manifest.webmanifest',
   './fonts/nunito-latin-600-normal.woff2', './fonts/nunito-latin-800-normal.woff2',

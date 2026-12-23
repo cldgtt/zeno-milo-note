@@ -28,7 +28,7 @@ Per provarlo sul computer: `python3 -m http.server` in questa cartella, poi apri
 
 ## Aggiornare il gioco
 
-Carica i file modificati e aumenta il numero di `VERSIONE` in `sw.js` (`v1` → `v2`), così tutti ricevono la nuova versione.
+Carica i file modificati e aumenta il numero di `VERSIONE` in `sw.js` (per esempio `v4` → `v5`), così tutti ricevono la nuova versione.
 
 ## File
 
