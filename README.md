@@ -1,11 +1,12 @@
 # Zeno e Milo e la partita delle note
 
-Gioco didattico per imparare a leggere le note sul pentagramma in chiave di violino. La palla è una semibreve: tocca il tasto giusto sulla tastiera e il personaggio la rimanda indietro.
+Gioco didattico per imparare a leggere le note sul pentagramma in chiave di violino, di basso o entrambe. La palla è una semibreve: tocca il tasto giusto sulla tastiera e il personaggio la rimanda indietro.
 
 - **Sport:** tennis, ping pong, calcio, hockey su ghiaccio
-- **Personaggi:** Zeno e Milo, ciascuno in cinque versioni: Normale, Robo, Gommi, Magma, Abisso
-- **Note:** solo righe, solo spazi, righe e spazi, oppure dal Do basso al La acuto
-- **Tastiera:** 1 ottava (conta il nome) o 2 ottave (conta anche l'ottava)
+- **Personaggi:** Zeno e Milo, ciascuno in sei versioni: Normale, Robo, Gommi, Magma, Abisso, più GattoZeno e TanukiMilo
+- **Chiave:** violino, basso, oppure entrambe sul doppio pentagramma
+- **Note:** solo righe, solo spazi, righe e spazi, oppure tutte quelle della tastiera, tagli addizionali compresi
+- **Tastiera:** 1 ottava (conta il nome) o intera (conta anche l'ottava): 2 ottave, 4 con entrambe le chiavi
 
 Funziona anche senza connessione dopo la prima apertura.
 
@@ -28,7 +29,7 @@ Per provarlo sul computer: `python3 -m http.server` in questa cartella, poi apri
 
 ## Aggiornare il gioco
 
-Carica i file modificati e aumenta il numero di `VERSIONE` in `sw.js` (per esempio `v6` → `v7`), così tutti ricevono la nuova versione.
+Carica i file modificati e aumenta il numero di `VERSIONE` in `sw.js` (per esempio `v11` → `v12`), così tutti ricevono la nuova versione.
 
 ## File
 
